@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <h1>Your Dashboard</h1>
+
+    <div class="card">
+        <h3>Calculate BMI</h3>
+        <input type="number" id="height" placeholder="Height (m)">
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <button onclick="calculateBMI()">Calculate</button>
+
+        <p id="result"></p>
+    </div>
+
+    <div class="card">
+        <h3>Diet Recommendation</h3>
+        <p id="diet"></p>
+    </div>
+
+    <!-- ✅ NEW: History Table -->
+    <div class="card">
+        <h3>BMI History</h3>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Height</th>
+                    <th>Weight</th>
+                    <th>BMI</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody id="historyTable"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<!-- ✅ IMPORTANT: correct JS file -->
+<script src="../js/dashboard.js"></script>
+
+</body>
+</html>
